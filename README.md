@@ -1,273 +1,405 @@
-<!-- Header -->
+<!-- Animated SVGs are served from the portfolio: public/readme/*.svg → https://aryansin1234.github.io/readme/ -->
+
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12&height=220&section=header&text=Aryan%20Singh&fontSize=65&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Builder%20%C2%B7%20Automator%20%C2%B7%20Agentic%20AI%20Enthusiast&descAlignY=58&descAlign=50" width="100%"/>
+<a href="https://aryansin1234.github.io">
+  <img src="https://aryansin1234.github.io/readme/hero.svg" width="100%" alt="Aryan Singh — From research to cloud to AI agents. I build what ships." />
+</a>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=800&color=7F77DD&center=true&vCenter=true&width=750&lines=Python+%7C+Go+%7C+Cloud+%7C+AI+%7C+Full+Stack+%E2%80%94+I+do+it+all;WebSocket+real-time+apps+that+actually+scale+%F0%9F%9A%80;Kubernetes+%2B+Terraform+%2B+Ansible+%3D+infra+zen+%E2%9A%99%EF%B8%8F;LangGraph+%2B+MCP+%3D+autonomous+AI+that+thinks+%F0%9F%A4%96;From+kernel+syscalls+to+AI+agents+%E2%80%94+same+energy+%F0%9F%94%A5;I+touch+every+layer+of+the+stack.+On+purpose." alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=900&color=5FE0C0&center=true&vCenter=true&width=820&height=46&lines=LangGraph+agents+that+plan%2C+reason+and+ship+%F0%9F%A4%96;Kubernetes+%2B+Istio+%2B+SSO+%E2%80%94+hardened%2C+not+hoped+%E2%9A%99%EF%B8%8F;An+encrypted+filesystem+in+C%2C+because+depth+matters+%F0%9F%94%90;Embed+%E2%86%92+Prototype+%E2%86%92+Productionize+%E2%86%92+Hand+off+%F0%9F%9A%80;Next+stop%3A+the+customer%27s+front+line+%F0%9F%8C%8D" alt="Typing SVG" />
 
+[![SAP Labs India](https://img.shields.io/badge/STAR%20Scholar%20@-SAP%20Labs%20India-0FAAFF?style=for-the-badge&logo=sap&logoColor=white)](https://www.sap.com)
+[![Portfolio](https://img.shields.io/badge/Live-Portfolio-5fe0c0?style=for-the-badge&logo=githubpages&logoColor=071210)](https://aryansin1234.github.io)
+[![Paper](https://img.shields.io/badge/Published-Research%20Paper-a48bff?style=for-the-badge&logo=elsevier&logoColor=white)](https://www.sciencedirect.com/science/article/pii/S1877050925011020)
+[![Profile Views](https://komarev.com/ghpvc/?username=aryansin1234&color=13624f&style=for-the-badge&label=VISITORS)](https://github.com/Aryansin1234)
+
+</div>
+
+<img src="https://aryansin1234.github.io/readme/divider.svg" width="100%" />
+
+## 🛰️ `boot --profile aryan`
+
+<div align="center">
+  <img src="https://aryansin1234.github.io/readme/terminal.svg" width="88%" alt="boot sequence: research, systems, cloud, agents, teaching — next deployment loading" />
+</div>
+
+> **I'm the engineer between the customer's problem and production.**
+> I scope it with the people who feel the pain, prototype it with agents in days, harden it on Kubernetes and stay until it works. Then I teach it, so the next team doesn't need me.
+
+<img src="https://aryansin1234.github.io/readme/divider.svg" width="100%" />
+
+## 🌿 `git log --graph career`
+
+```mermaid
+%%{init: {'theme':'base','gitGraph':{'showBranches':true,'mainBranchName':'aryan'},'themeVariables':{'git0':'#5fe0c0','git1':'#a48bff','git2':'#0FAAFF','git3':'#f5c36b','git4':'#e8f1ef','gitBranchLabel0':'#071210','gitBranchLabel1':'#071210','gitBranchLabel2':'#071210','gitBranchLabel3':'#071210','commitLabelColor':'#e8f1ef','commitLabelBackground':'#121b1e','commitLabelFontSize':'12px','fontFamily':'monospace'}}}%%
+gitGraph
+  commit id: "BCA · Graphic Era (2022)"
+  branch research
+  commit id: "transfer-learning CNN"
+  commit id: "📄 paper @ FTNCT-06" tag: "published"
+  checkout aryan
+  merge research
+  branch systems
+  commit id: "🔐 FuseVault in C"
+  commit id: "☁️ Neuro Detect on AWS"
+  checkout aryan
+  merge systems id: "CGPA 8.9 (2025)"
+  branch sap-labs
+  commit id: "STAR Scholar"
+  commit id: "🎮 Techingo · 1k+ live"
+  commit id: "🏁 Vibeathon on Kyma"
+  commit id: "🧪 AgentX" tag: "Invent 2026"
+  commit id: "🎓 AI Enablement"
+  checkout aryan
+  merge sap-labs id: "🤖 CREW"
+  branch next
+  commit id: "embed with customers" type: HIGHLIGHT
+  commit id: "ship agents to their prod" type: HIGHLIGHT
+```
+
+<img src="https://aryansin1234.github.io/readme/divider.svg" width="100%" />
+
+## 🎯 How an engagement with me goes
+
+```mermaid
+%%{init: {'theme':'base','themeVariables':{'actorBkg':'#121b1e','actorBorder':'#5fe0c0','actorTextColor':'#e8f1ef','signalColor':'#a48bff','signalTextColor':'#9db0ad','noteBkgColor':'#13624f','noteTextColor':'#ffffff','noteBorderColor':'#5fe0c0','activationBkgColor':'#a48bff','fontFamily':'monospace'}}}%%
+sequenceDiagram
+    autonumber
+    actor C as 🧑‍💼 Team with a problem
+    participant A as 🧭 Aryan
+    participant G as 🤖 Agent
+    participant K as ☸️ Production
+    Note over C,A: 01 · EMBED — Day 0–2
+    C->>A: "This workflow eats our week"
+    A->>C: interviews ops · eng · security
+    A-->>A: 14 pain points → 3 worth automating
+    Note over A,G: 02 · PROTOTYPE — Day 3–7
+    A->>G: LangGraph routing + tools + RAG on real data
+    G-->>C: live demo · eval baseline · go / no-go
+    Note over G,K: 03 · PRODUCTIONIZE
+    A->>K: Kubernetes · SSO · audit logs · evals · monitoring
+    K-->>C: hardened, observable, shipped 🚀
+    Note over C,K: 04 · SCALE & HAND OFF
+    A->>C: docs · training · runbooks
+    C-->>K: runs it without me ✅
+```
+
+<img src="https://aryansin1234.github.io/readme/divider.svg" width="100%" />
+
+## 🏢 At SAP Labs India
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🎓 AI Learning Enablement
+<sub><code>Jun 2026 → present</code></sub>
+
+- 🎤 Speaker on **RAG**, **Joule Work Desktop** & **Claude Code** — 2026 Scholar Training, Academy for Cloud Delivery
+- 🧩 Core developer of **Invent for Customers** on **SAP BTP**
+- ⚡ **Learning Fest 3.0** automation → 1,500+ access-controlled folders
+- 📉 **Headroom Visualiser** — interactive token-compression activity
+- 💬 **AI Code Camps FAQ chatbot** — prompts, knowledge base, failure analysis
+
+</td>
+<td width="50%" valign="top">
+
+### 🚀 MD's Office · Innovation Platforms
+<sub><code>Aug 2025 → Jun 2026</code></sub>
+
+- 🏁 **Vibeathon** — hackathon platform on **Kyma + Istio**, 5 roles, dual SSO (XSUAA + Google OAuth), 4-phase hardening
+- 🧪 **AgentX** — intent-driven LangGraph API-testing agent, **Invent for Scholars 2026**
+- 🎮 **Techingo** — real-time game on Kubernetes + Redis pub/sub + Gemini
+- 🎪 Core organising team, **d-com 2026**
+
+</td>
+</tr>
+</table>
+
+<img src="https://aryansin1234.github.io/readme/divider.svg" width="100%" />
+
+## 🛠️ Things I've Built
+
+<div align="center">
+  <img src="https://aryansin1234.github.io/readme/crew.svg" width="92%" alt="CREW architecture: brief → ORACLE router → 6 parallel agents → human gate → GitHub" />
+</div>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+#### 🤖 [CREW](https://github.com/Aryansin1234)
+Self-hosted multi-agent coding platform. An ORACLE router fans work out to **6 parallel agents**, fed by a ChromaDB knowledge graph and Mem0 memory — with a human gate before every push.
+
+`LangGraph` `FastAPI` `ChromaDB` `Claude` `Next.js` `Mem0`
+
+</td>
+<td width="50%" valign="top">
+
+#### 🔐 [FuseVault](https://github.com/Aryansin1234/FuseVault)
+Encrypted FUSE filesystem written from scratch in **C**. AES-256 on every write, Argon2id + envelope encryption, a hash-chained audit log, and keys that never touch swap.
+
+`C` `OpenSSL` `Argon2id` `FUSE` `Linux`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+#### 📝 [InkDown](https://github.com/Aryansin1234/InkDown)
+Markdown → **PDF · Word · EPUB · HTML · Reveal.js slides** with Mermaid and KaTeX. Ships as web app, CLI, REST service and a [VS Code extension](https://marketplace.visualstudio.com/items?itemName=inkdown.inkdown-vscode). 100% local.
+
+`Node.js` `Puppeteer` `Mermaid` `KaTeX`
+
+</td>
+<td width="50%" valign="top">
+
+#### 🧠 [Neuro Detect](https://github.com/Aryansin1234/Brain-Tumor-Detection-Application)
+Brain-tumour detection CNN with an MRI web tool — Dockerised on **AWS EC2**, provisioned with **Terraform**. [Published research →](https://www.sciencedirect.com/science/article/pii/S1877050925011020)
+
+`TensorFlow` `Docker` `AWS` `Terraform`
+
+</td>
+</tr>
+</table>
+
+<details>
+<summary><b>📐 Where each project sits — click to open the map</b></summary>
 <br/>
 
-[![SAP Labs](https://img.shields.io/badge/Intern%20@-SAP%20Labs%20Bangalore-0FAAFF?style=for-the-badge&logo=sap&logoColor=white)](https://www.sap.com)
-[![Open to Collab](https://img.shields.io/badge/Open%20to-Anything%20Worth%20Building-1D9E75?style=for-the-badge&logo=handshake&logoColor=white)]()
-[![Profile Views](https://komarev.com/ghpvc/?username=aryansin1234&color=7F77DD&style=for-the-badge&label=PROFILE+VIEWS)]()
+```mermaid
+%%{init: {'theme':'base','themeVariables':{'quadrant1Fill':'#13624f','quadrant2Fill':'#182428','quadrant3Fill':'#121b1e','quadrant4Fill':'#241d3d','quadrant1TextFill':'#e8f1ef','quadrant2TextFill':'#9db0ad','quadrant3TextFill':'#9db0ad','quadrant4TextFill':'#e8f1ef','quadrantPointFill':'#5fe0c0','quadrantPointTextFill':'#e8f1ef','quadrantXAxisTextFill':'#9db0ad','quadrantYAxisTextFill':'#9db0ad','quadrantTitleFill':'#5fe0c0','quadrantInternalBorderStrokeFill':'#62746f','quadrantExternalBorderStrokeFill':'#62746f'}}}%%
+quadrantChart
+    title Depth of the stack vs people it reaches
+    x-axis Product layer --> Metal layer
+    y-axis One user --> Hundreds of users
+    quadrant-1 Deep and wide
+    quadrant-2 Built for crowds
+    quadrant-3 Playground
+    quadrant-4 Deep craft
+    Techingo: [0.55, 0.92]
+    Vibeathon: [0.68, 0.8]
+    Invent for Customers: [0.35, 0.72]
+    AgentX: [0.5, 0.55]
+    CREW: [0.62, 0.42]
+    InkDown: [0.3, 0.38]
+    Neuro Detect: [0.58, 0.24]
+    FuseVault: [0.93, 0.15]
+```
+</details>
 
+<details>
+<summary><b>🔐 How FuseVault keeps keys off the disk</b></summary>
+<br/>
+
+```mermaid
+%%{init: {'theme':'base','themeVariables':{'primaryColor':'#121b1e','primaryTextColor':'#e8f1ef','primaryBorderColor':'#a48bff','lineColor':'#5fe0c0','fontFamily':'monospace'}}}%%
+flowchart LR
+    P["🔑 passphrase"] -->|Argon2id| KEK["KEK"]
+    KEK -->|unwraps| DEK["DEK<br/><sub>mlock · OPENSSL_cleanse</sub>"]
+    W["write(file)"] --> AES{{"AES-256-CBC"}}
+    DEK --> AES
+    AES --> D[("ciphertext on disk")]
+    W -.-> L["⛓️ SHA-256 hash-chained audit log"]
+```
+</details>
+
+<img src="https://aryansin1234.github.io/readme/divider.svg" width="100%" />
+
+## ⚡ The Toolkit
+
+<table>
+<tr>
+<td width="52%" align="center" valign="middle">
+  <img src="https://aryansin1234.github.io/readme/radar.svg" width="100%" alt="Skill radar: agentic AI, cloud & k8s, security, systems, full-stack, teaching" />
+</td>
+<td width="48%" valign="middle">
+
+**🤖 Agentic AI**<br/>
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![RAG](https://img.shields.io/badge/RAG-13624f?style=flat-square)
+![MCP](https://img.shields.io/badge/MCP-a48bff?style=flat-square&logo=anthropic&logoColor=white)
+![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=anthropic&logoColor=white)
+![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
+![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6446?style=flat-square)
+
+**☁️ Cloud & Platform**<br/>
+<img src="https://skillicons.dev/icons?i=aws,gcp,kubernetes,docker,terraform,ansible&theme=dark&perline=6" height="40" /><br/>
+<img src="https://skillicons.dev/icons?i=jenkins,grafana,prometheus,linux,nginx&theme=dark&perline=6" height="40" /><br/>
+![SAP BTP](https://img.shields.io/badge/SAP_BTP-Cloud_Foundry_·_Kyma-0FAAFF?style=flat-square&logo=sap&logoColor=white)
+![Istio](https://img.shields.io/badge/Istio-466BB0?style=flat-square&logo=istio&logoColor=white)
+
+**💻 Languages & Web**<br/>
+<img src="https://skillicons.dev/icons?i=py,go,java,ts,bash,c&theme=dark&perline=6" height="40" /><br/>
+<img src="https://skillicons.dev/icons?i=react,nodejs,fastapi,nextjs,mongodb,redis&theme=dark&perline=6" height="40" />
+
+**🛡️ Security**<br/>
+![AES-256](https://img.shields.io/badge/AES--256-13624f?style=flat-square)
+![OAuth](https://img.shields.io/badge/OAuth_2.0_/_JWT-000000?style=flat-square&logo=jsonwebtokens)
+![RBAC](https://img.shields.io/badge/RBAC-a48bff?style=flat-square)
+![mTLS](https://img.shields.io/badge/mTLS-0b7d67?style=flat-square)
+![GDPR](https://img.shields.io/badge/GDPR-0FAAFF?style=flat-square)
+
+</td>
+</tr>
+</table>
+
+<details>
+<summary><b>🧠 The whole stack as a mind map</b></summary>
+<br/>
+
+```mermaid
+%%{init: {'theme':'base','themeVariables':{'primaryColor':'#13624f','primaryTextColor':'#e8f1ef','primaryBorderColor':'#5fe0c0','lineColor':'#a48bff','fontFamily':'monospace'}}}%%
+mindmap
+  root((Aryan))
+    Agents
+      LangGraph
+      LangChain
+      RAG
+      MCP
+      ChromaDB · Mem0
+      Claude · Gemini · OpenAI
+    Platform
+      Kubernetes
+      Istio
+      SAP BTP · Kyma
+      AWS · GCP
+      Terraform · Ansible
+      Jenkins · Grafana
+    Systems
+      C
+      Linux · FUSE
+      Bash
+      Go
+    Product
+      React · TypeScript
+      Node · FastAPI
+      Next.js
+      MongoDB · Redis
+    People
+      Talks
+      Training
+      Docs & hand-off
+```
+</details>
+
+<img src="https://aryansin1234.github.io/readme/divider.svg" width="100%" />
+
+## 🔥 Right Now
+
+<div align="center">
+  <img src="https://aryansin1234.github.io/readme/now.svg" width="88%" alt="Live now: teaching RAG and Claude Code, shipping Invent for Customers, growing CREW. Levelling up: M.Tech, AWS, CKA, CKAD, Terraform, Claude Certified Architect." />
 </div>
 
----
+<details>
+<summary><b>⏱️ Where my week actually goes</b></summary>
+<br/>
 
-## 🧠 `whoami --verbose`
-
-```bash
-aryan@universe:~$ cat identity.json
+```mermaid
+%%{init: {'theme':'base','themeVariables':{'pie1':'#5fe0c0','pie2':'#a48bff','pie3':'#0FAAFF','pie4':'#f5c36b','pie5':'#13624f','pie6':'#e8f1ef','pieTitleTextColor':'#5fe0c0','pieSectionTextColor':'#071210','pieLegendTextColor':'#9db0ad','pieStrokeColor':'#090e10','pieOuterStrokeColor':'#090e10'}}}%%
+pie showData
+    title A typical week (roughly)
+    "Building agents" : 30
+    "Platform & infra" : 22
+    "Teaching & talks" : 15
+    "Learning & certs" : 15
+    "Talking to the people who'll use it" : 12
+    "2am rabbit holes" : 6
 ```
+</details>
 
-```json
-{
-  "name"        : "Aryan Singh",
-  "title"       : "Full-Stack · DevOps · Cloud · Agentic AI",
-  "location"    : "Bangalore, India 🇮🇳",
-  "currently"   : "Intern @ SAP Labs",
-  "superpower"  : "I touch every layer of the stack — and make them talk to each other",
-  "approach"    : "Problem first. Stack second. Ship always.",
-  "learning"    : ["Advanced Kubernetes", "Terraform at scale", "Multi-agent AI systems"],
-  "building"    : ["TechIngo", "InkDown", "Agentic AI workflows"],
-  "philosophy"  : "Automate the boring. Build the interesting. Ship the useful."
-}
-```
+<details>
+<summary><b>🎓 Education</b></summary>
+<br/>
 
-```bash
-aryan@universe:~$ echo $ADAPTABILITY
-> Fast learner. Context switcher. Zero ego about picking up new tools.
-> From C + Bash (low-level) → React (frontend) → LangGraph (AI agents) — same energy, different layer.
-> Give me a new stack. I'll be productive by end of week.
-```
+| | |
+|---|---|
+| 🏛️ **M.Tech, Software Engineering** | BITS Pilani (WILP) — in progress |
+| 🎓 **Bachelor of Computer Applications** | Graphic Era University, Dehradun · 2022–2025 · **CGPA 8.9** |
+| 📄 **Research** | *Revolutionizing Brain Tumor Diagnosis with CNNs* — FTNCT-06, Dec 2024 |
+</details>
 
----
+<img src="https://aryansin1234.github.io/readme/divider.svg" width="100%" />
 
-## ⚡ The Full Stack
-
-> I don't just know tools — I know *when* and *why* to use them.
+## 🤝 Bring Me a Problem
 
 <div align="center">
 
-### 🔤 Languages
+| 💡 | 🤖 | ⚙️ | 🎤 |
+|:---:|:---:|:---:|:---:|
+| **Messy workflow?**<br/><sub>let's map it together</sub> | **Need an agent in days?**<br/><sub>LangGraph · RAG · tools</sub> | **Stuck in a notebook?**<br/><sub>k8s · SSO · evals · monitoring</sub> | **Team needs to learn it?**<br/><sub>sessions · docs · hand-off</sub> |
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-
-### ☁️ Cloud & Infrastructure
-
-![AWS](https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
-![Terraform](https://img.shields.io/badge/Terraform-623CE4?style=for-the-badge&logo=terraform&logoColor=white)
-![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=for-the-badge&logo=ansible&logoColor=white)
-![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
-![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
-
-### 🤖 AI · Agents · Automation
-
-![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-![MCP](https://img.shields.io/badge/MCP-Model_Context_Protocol-7F77DD?style=for-the-badge&logo=anthropic&logoColor=white)
-![Agentic AI](https://img.shields.io/badge/Agentic_AI-Multi--Agent_Orchestration-D85A30?style=for-the-badge)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-
-### 🗄️ Databases & Messaging
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-![Kafka](https://img.shields.io/badge/Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white)
-
-### 🎨 Frontend & Real-Time
-
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
-![WebSockets](https://img.shields.io/badge/WebSockets-Real--Time-010101?style=for-the-badge&logo=socket.io&logoColor=white)
-
-### 🏗️ Concepts & Practices
-
-![System Design](https://img.shields.io/badge/System_Design-Scalable_Architecture-1D9E75?style=for-the-badge)
-![Microservices](https://img.shields.io/badge/Microservices-Distributed_Systems-7F77DD?style=for-the-badge)
-![CI/CD](https://img.shields.io/badge/CI%2FCD-Automation_First-D24939?style=for-the-badge)
-![IaC](https://img.shields.io/badge/IaC-Infrastructure_as_Code-623CE4?style=for-the-badge)
+**If it solves a real problem for real people, I'm in.**
 
 </div>
 
----
+<img src="https://aryansin1234.github.io/readme/divider.svg" width="100%" />
 
-## 🚀 Projects I've Built — and Why They Matter
+## 📊 Telemetry
 
-### 🎮 TechIngo
-> *The modern, real-time twist on Bingo — built for tech learners*
+<div align="center">
 
-WebSocket-powered **multiplayer game** where teams compete in real time. Not just another quiz app — it's engaging, fast, and actually fun. Built to prove that learning doesn't have to be passive.
+<img src="https://github-readme-stats.vercel.app/api?username=aryansin1234&show_icons=true&theme=tokyonight&hide_border=true&bg_color=090e10&title_color=5fe0c0&icon_color=a48bff&text_color=e8f1ef&count_private=true&include_all_commits=true" height="165" />
+<img src="https://streak-stats.demolab.com?user=aryansin1234&theme=tokyonight&hide_border=true&background=090e10&ring=5fe0c0&fire=a48bff&currStreakLabel=5fe0c0&sideLabels=e8f1ef&dates=9db0ad&currStreakNum=e8f1ef&sideNums=e8f1ef&timezone=Asia%2FKolkata" height="165" />
 
-![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
-![WebSockets](https://img.shields.io/badge/-WebSockets-010101?style=flat-square&logo=socket.io&logoColor=white)
-![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+<img src="https://github-readme-stats.vercel.app/api/top-langs?username=aryansin1234&layout=donut-vertical&theme=tokyonight&hide_border=true&bg_color=090e10&title_color=5fe0c0&text_color=e8f1ef&langs_count=6" height="300" />
+<img src="https://github-profile-trophy.vercel.app/?username=aryansin1234&theme=tokyonight&no-frame=true&no-bg=true&column=3&row=3&margin-w=8&margin-h=8" height="300" />
 
-**Status:** 🟢 Active &nbsp;·&nbsp; [View Repo →](https://github.com/Aryansin1234)
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=aryansin1234&theme=tokyo-night&hide_border=true&bg_color=090e10&color=5fe0c0&line=a48bff&point=ffffff&area=true&area_color=13624f" width="100%" />
 
----
+<!--
+  🐍 Contribution snake — add the Platane/snk GitHub Action to the profile repo (output → `output` branch), then uncomment:
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Aryansin1234/Aryansin1234/output/github-contribution-grid-snake-dark.svg" />
+    <img src="https://raw.githubusercontent.com/Aryansin1234/Aryansin1234/output/github-contribution-grid-snake.svg" width="100%" />
+  </picture>
+-->
 
-### 🔐 FuseVault
-> *Going to the metal — C + Bash secure secrets vault*
+</div>
 
-Built this to deeply understand how things work at the OS level. Encryption, file I/O, process management — no frameworks, no abstractions. Just raw systems programming and a lot of learning.
+<img src="https://aryansin1234.github.io/readme/divider.svg" width="100%" />
 
-![C](https://img.shields.io/badge/-C-A8B9CC?style=flat-square&logo=c&logoColor=black)
-![Bash](https://img.shields.io/badge/-Bash-4EAA25?style=flat-square&logo=gnu-bash&logoColor=white)
-![Linux](https://img.shields.io/badge/-Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-
-**Status:** 🟢 Active &nbsp;·&nbsp; [View Repo →](https://github.com/Aryansin1234)
-
----
-
-### 📝 InkDown
-> *Markdown in. Beautiful documents out.*
-
-End-to-end tool for converting Markdown into pixel-perfect PDF & DOCX — syntax highlighting, smart tables, page control, and a polished web UI. Built because your `.md` files deserve better than a plain text viewer.
-
-![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
-![Express](https://img.shields.io/badge/-Express-000000?style=flat-square&logo=express&logoColor=white)
-![Puppeteer](https://img.shields.io/badge/-Puppeteer-40B5A4?style=flat-square&logo=puppeteer&logoColor=white)
-![OOXML](https://img.shields.io/badge/-OOXML-D83B01?style=flat-square&logo=microsoftword&logoColor=white)
-
-**Status:** 🟢 Active &nbsp;·&nbsp; [View Repo →](https://github.com/Aryansin1234)
-
----
-
-### 🤖 Agentic AI Systems
-> *Multi-agent orchestration · MCP · Autonomous workflows*
-
-Building the next layer of AI — agents that plan, reason, and act autonomously. Using LangGraph + MCP to push what AI can actually *do* beyond just answering questions.
-
-![LangGraph](https://img.shields.io/badge/-LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![MCP](https://img.shields.io/badge/-MCP-7F77DD?style=flat-square&logo=anthropic&logoColor=white)
-
-**Status:** 🔨 Building &nbsp;·&nbsp; [View Repo →](https://github.com/Aryansin1234)
-
----
-
-## 🤝 Let's Build Something
+## 🎧 Off-Duty
 
 ```bash
-aryan@universe:~$ cat open_to.md
+aryan@sap-labs:~$ ps aux --off-duty
+PID   %CPU   PROCESS
+001   42.0   🍳 cooking        # recipes are just algorithms with better outputs
+002   31.5   🎵 music          # headphones on = deep-work mode
+003   18.0   🕳️  rabbit-holes   # new tech at 2am, sleep is a suggestion
+004    8.5   📚 ai-papers      # reading them for fun is completely normal
 ```
 
-> I'm not selective — I'm open to **any idea worth building**.
-
-| What | Details |
-|------|---------|
-| 💡 **Brainstorm** | Got a half-baked idea? Let's shape it into something real |
-| 🤖 **AI-Powered Products** | LangGraph · MCP · agentic workflows · intelligent automation |
-| ⚙️ **DevOps & Infra** | CI/CD pipelines · IaC · cloud-native architecture |
-| 🌐 **Full-Stack Apps** | WebSocket-powered, real-time, scalable from day one |
-| 🔬 **Open Source** | Contributing, collaborating, learning in public |
-| 🚀 **Side Projects** | Not just toys — things with real users and real impact |
-
-> **If you're building something that solves a real problem — I'm in.**
-
----
-
-## 🔥 Currently Up To
-
-```
-🟢 LIVE   Interning @ SAP Labs Bangalore — DevOps & cloud automation
-🟢 LIVE   Building agentic AI workflows — LangGraph · MCP · multi-agent orchestration
-🔨 WIP    Expanding TechIngo — new game modes + scalability improvements
-🔨 WIP    Deep-diving Kubernetes & Terraform at production scale
-📚 NEXT   Distributed systems · Go microservices · advanced system design
-```
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<!-- count_private + include_all_commits fixes missing commit counts -->
-<img src="https://github-readme-stats.vercel.app/api?username=aryansin1234&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=7F77DD&icon_color=1D9E75&count_private=true&include_all_commits=true" width="48%" />
-<!-- demolab endpoint is far more stable than the herokuapp one -->
-<img src="https://streak-stats.demolab.com?user=aryansin1234&theme=tokyonight&hide_border=true&background=0d1117&ring=7F77DD&fire=D85A30&currStreakLabel=7F77DD&timezone=Asia%2FKolkata" width="48%" />
-
-<!-- profile-details card tracks commits + PRs + issues + reviews reliably -->
-<img src="https://github-readme-stats.vercel.app/api/top-langs?username=aryansin1234&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=7F77DD&langs_count=10" width="48%" />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=aryansin1234&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=7F77DD&line=1D9E75&point=D85A30" width="98%" />
-
-</div>
-
----
-
-## 🏆 GitHub Trophies
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=aryansin1234&theme=tokyonight&no-frame=true&column=7&margin-w=4" />
-</div>
-
----
-
-## 🎮 Know Me Better
-
-> Pick one — just for fun!
-
-**When I'm not coding, I'm probably...**
-- 🍳 Cooking something up — I treat recipes like algorithms
-- 🎵 Vibing to music — it's my focus mode BGM
-- 🕳️ Down a new tech rabbit hole at 2am
-
-**My ideal Saturday is...**
-- 🚀 Shipping a side project
-- 🍜 Trying a new recipe + music + code in parallel
-- 📚 Reading about agentic AI workflows at 1am
-
----
-
-## ⚡ Random Facts
+<details>
+<summary><b>🎲 Roll a random fact</b></summary>
+<br/>
 
 ```python
-random_facts = [
-    "🍳 I treat cooking recipes like software — modular, composable, debuggable",
-    "🎵 Music is my flow state activator — headphones on = deep work mode",
-    "🤖 I built my first automation script just to avoid a repetitive task",
-    "☕ Coffee + terminal + lo-fi = peak productivity setup",
-    "🧠 I read AI papers for fun and think that's completely normal",
-    "🌙 My best ideas arrive at 1am — sleep is a suggestion",
-    "⚙️  I went from React → C → LangGraph in one month. Adaptability is a feature.",
-    "🔍 I understand the stack from kernel syscalls to AI agent orchestration",
+facts = [
+    "I wrote an encrypted filesystem in C to understand what 'secure' really means.",
+    "My first automation existed purely to avoid doing a boring task twice.",
+    "I went from a research paper to Kubernetes to AI agents. Same energy, new layer.",
+    "My portfolio has an offline chatbot that can't hallucinate. On purpose.",
+    "Give me a new stack on Monday. I'll be shipping with it by Friday.",
 ]
-
-print(random.choice(random_facts))
-# Every visitor sees a different side of me 😄
+print(random.choice(facts))
 ```
-
----
-
-## 🤝 Let's Connect
+</details>
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/aryansingh1312)
-[![Gmail](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:aryansin2468@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Aryansin1234)
+## 📡 Open a Channel
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-5fe0c0?style=for-the-badge&logo=githubpages&logoColor=071210)](https://aryansin1234.github.io)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aryansingh1312)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:aryansin2468@gmail.com)
 [![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://www.leetcode.com/aryansin2468)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/aryansingh4894)
-[![Resume](https://img.shields.io/badge/Resume-7F77DD?style=for-the-badge&logo=googledrive&logoColor=white)](https://drive.google.com/file/d/1nRRTd-ryyVD5SCcixiBxdLc_s5pfDOT7/view?usp=drive_link)
+[![Resume](https://img.shields.io/badge/Résumé-a48bff?style=for-the-badge&logo=readdotcv&logoColor=white)](https://aryansin1234.github.io/Aryan%20Singh%20Resume.pdf)
 
-<br/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&pause=1200&color=9DB0AD&center=true&vCenter=true&width=600&lines=Scope+it.+Ship+it.+Teach+it.;Replies+within+24+hours+%E2%9A%A1;Bring+me+a+problem+worth+solving." alt="outro" />
 
-> *"Automate the boring. Build the interesting. Ship the useful."*
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12&height=120&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:a48bff,50:13624f,100:5fe0c0&height=140&section=footer&animation=twinkling" width="100%"/>
 
 </div>
